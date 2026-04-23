@@ -7,7 +7,7 @@ default-run = "insolance"
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
 [dependencies]
-rand = "0.8.5"
+rand = "0.8.6"
 libc = "*"
 rayon = "1.9.0"
 serde = { version = "1.0.197", features = ["derive"] }
